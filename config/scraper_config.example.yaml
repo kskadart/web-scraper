@@ -1,0 +1,24 @@
+# Pages to scrape. Each entry can optionally follow nested links.
+#
+#   url:        seed page URL
+#   patterns:   (optional) only follow nested links matching these globs
+#   max_depth:  (optional) 0 = seed only, 1 = seed + direct links (default: global)
+#   max_pages:  (optional) cap nested pages per seed (default: global)
+
+pages:
+  # ── Python docs (hub page — follow links) ──────────────────────────────────
+  - url: "https://docs.python.org/3/tutorial/index.html"
+    max_depth: 1
+    max_pages: 5
+    patterns: ["*/tutorial/*"]
+
+  # ── Wikipedia (single pages, no deep crawl) ─────────────────────────────────
+  - url: "https://en.wikipedia.org/wiki/Web_scraping"
+  - url: "https://en.wikipedia.org/wiki/Natural_language_processing"
+  - url: "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+
+# Global settings
+settings:
+  max_depth: 0           # Default: seed pages only
+  max_pages: 10          # Default: max pages per seed
+  output: "output/corpus.json"
