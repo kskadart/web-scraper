@@ -1,0 +1,17 @@
+[project]
+name = "simple-web-scraper"
+version = "0.3.0"
+description = "Simple web scraper for RAG corpus collection"
+author = ["tg: kskada"]
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "crawl4ai==0.8.0",
+    "pydantic==2.12.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.0.2",
+]

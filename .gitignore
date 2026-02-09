@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+output/*.json
+config/scraper_config.yaml
+*.log
+.DS_Store
+.ruff_cache/
+*.pyc
